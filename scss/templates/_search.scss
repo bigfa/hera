@@ -67,6 +67,17 @@
     position: relative;
     z-index: 1000;
 
+    button {
+        background: transparent;
+        border: 0;
+        padding: 0;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--hera-text-color);
+    }
+
     @media screen and (max-width: 720px) {
         display: flex;
         justify-content: space-between;
@@ -121,7 +132,6 @@
         justify-content: flex-start;
         align-items: flex-start;
         font-size: 16px;
-        position: relative;
         transform: translate3d(105%, 0, 0);
         position: fixed;
         top: 0;

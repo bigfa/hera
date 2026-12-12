@@ -1,7 +1,7 @@
 <?php
 
 /**
- * The template for displaying posts in the Status post format
+ * The template part for displaying post pagination
  *
  * @package Bigfa
  * @subpackage Hera
@@ -11,7 +11,7 @@
 echo get_the_posts_pagination(
     array(
         'mid_size'  => 1,
-        'class' => '',
-        'prev_next' => false
+        'class'     => '',
+        'prev_next' => false,
     )
 );

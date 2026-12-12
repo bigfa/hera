@@ -13,6 +13,7 @@
  * @since Hera 0.0.1
  */
 
+global $heraSetting;
 get_header(); ?>
 <?php get_template_part('template-parts/search-bar'); ?>
 
@@ -21,7 +22,7 @@ get_header(); ?>
         while (have_posts()) : the_post(); ?>
             <article class="hArticle" itemscope="itemscope" itemtype="http://schema.org/Article">
                 <header class="hArticle--header">
-                    <h2 class="hArticle--headline" itemprop="headline"><?php the_title(); ?></h2>
+                    <h1 class="hArticle--headline" itemprop="headline"><?php the_title(); ?></h1>
                 </header>
                 <div class="hArticle--body hGraph" itemprop="articleBody">
                     <?php the_content(); ?>
@@ -34,7 +35,7 @@ get_header(); ?>
     endif; ?>
     <?php if ($heraSetting->get_setting('back2home')) : ?>
         <div class="back">
-            <a href="<?php echo home_url(); ?>"><?php _e('Back to homepage', 'Hera'); ?></a>
+            <a href="<?php echo esc_url(home_url('/')); ?>"><?php esc_html_e('Back to homepage', 'Hera'); ?></a>
         </div>
     <?php endif; ?>
 </div>

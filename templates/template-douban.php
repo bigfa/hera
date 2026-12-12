@@ -10,7 +10,7 @@ get_header(); ?>
         while (have_posts()) : the_post(); ?>
             <article class="hArticle" itemscope="itemscope" itemtype="http://schema.org/Article">
                 <header class="hArticle--header">
-                    <h2 class="hArticle--headline" itemprop="headline"><?php the_title(); ?></h2>
+                    <h1 class="hArticle--headline" itemprop="headline"><?php the_title(); ?></h1>
                 </header>
                 <div class="hGraph hArticle--body" itemprop="articleBody">
                     <?php the_content(); ?>

@@ -158,6 +158,8 @@ textarea.code {
 
 .form-table .pure-setting-switch {
     display: inline-block;
+    padding: 0;
+    cursor: pointer;
     height: 18px;
     width: 42px;
     border: 1px solid #cfd6e5;
@@ -229,6 +231,7 @@ textarea.code {
 .button--save {
     color: rgb(255, 255, 255);
     background-color: #737f99;
+    border: 0;
     padding: 10px 20px;
     text-decoration: none;
     line-height: 1.4;
@@ -238,8 +241,13 @@ textarea.code {
     transition: all 0.3s linear;
     border-radius: 3px;
 
-    &:hover {
+    &:hover:not(:disabled) {
         background: #455473;
+    }
+
+    &:disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
     }
 }
 

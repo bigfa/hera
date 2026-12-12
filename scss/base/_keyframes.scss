@@ -1,14 +1,3 @@
-@keyframes fadeOut-headings {
-    0% {
-        background: var(--block-separator-color);
-        box-shadow: 0 0 0 7px var(--block-separator-color);
-    }
-    100% {
-        background: var(--article-target-color);
-        box-shadow: 0 0 0 7px var(--article-target-color);
-    }
-}
-
 @keyframes comment--fresh {
     0% {
         background-color: var(--hera-comment-fresh-start-color);
@@ -26,5 +15,31 @@
 
     100% {
         transform: translateY(-50%);
+    }
+}
+
+@keyframes lds-ripple {
+    0% {
+        top: 36px;
+        left: 36px;
+        width: 0;
+        height: 0;
+        opacity: 0;
+    }
+
+    5% {
+        top: 36px;
+        left: 36px;
+        width: 0;
+        height: 0;
+        opacity: 1;
+    }
+
+    100% {
+        top: 0;
+        left: 0;
+        width: 72px;
+        height: 72px;
+        opacity: 0;
     }
 }

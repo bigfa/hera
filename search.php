@@ -13,7 +13,7 @@ get_header(); ?>
 <?php get_template_part('template-parts/search-bar'); ?>
 
 <div class="post--list">
-    <div class="search--title"><?php echo __('Search results for: ', 'Hera') . get_query_var('s'); ?></div>
+    <h1 class="search--title"><?php echo esc_html__('Search results for: ', 'Hera') . esc_html(get_search_query()); ?></h1>
     <?php if (have_posts()) : ?>
         <div class="hBlock--list">
             <?php while (have_posts()) : the_post();
@@ -21,6 +21,8 @@ get_header(); ?>
             endwhile; ?>
         </div>
     <?php get_template_part('template-parts/pagination');
-    endif; ?>
+    else : ?>
+        <div class="hComment--placeholder"><?php esc_html_e('No results found.', 'Hera'); ?></div>
+    <?php endif; ?>
 </div>
 <?php get_footer(); ?>

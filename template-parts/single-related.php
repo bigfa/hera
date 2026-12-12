@@ -7,74 +7,84 @@
  * @subpackage Hera
  * @since Hera 0.0.2
  */
-?>
 
-<?php
-// get same format related posts
-$the_query = new WP_Query(array(
-    'post_type' => 'post',
-    'post__not_in' => array(get_the_ID()),
-    'posts_per_page' => 4,
-    'category__in' => wp_get_post_categories(get_the_ID()),
-    'ignore_sticky_posts' => 1,
-    'tax_query' => get_post_format(get_the_ID()) ? array( // same post format
+$current_id     = get_the_ID();
+$current_format = get_post_format($current_id);
+$tax_query      = $current_format
+    ? array(
         array(
             'taxonomy' => 'post_format',
-            'field' => 'slug',
-            'terms' => array('post-format-' . get_post_format(get_the_ID())),
-            'operator' => 'IN'
-        )
-    ) : array()
+            'field'    => 'slug',
+            'terms'    => array('post-format-' . $current_format),
+            'operator' => 'IN',
+        ),
+    )
+    : array(
+        array(
+            'taxonomy' => 'post_format',
+            'field'    => 'slug',
+            'terms'    => array('post-format-status'),
+            'operator' => 'NOT IN',
+        ),
+    );
+
+$the_query = new WP_Query(array(
+    'post_type'           => 'post',
+    'post__not_in'        => array($current_id),
+    'posts_per_page'      => 4,
+    'category__in'        => wp_get_post_categories($current_id),
+    'ignore_sticky_posts' => 1,
+    'no_found_rows'       => true,
+    'tax_query'           => $tax_query,
 ));
+
 if ($the_query->have_posts()) : ?>
-    <h3 class="hRelated--heroTitle"><?php _e('Related Posts', 'Hera'); ?></h3>
+    <h3 class="hRelated--heroTitle"><?php esc_html_e('Related Posts', 'Hera'); ?></h3>
     <div class="hRelated--list">
         <?php
-        while ($the_query->have_posts()) : $the_query->the_post(); ?>
-            <?php if (get_post_format(get_the_ID()) == 'status') : ?>
+        while ($the_query->have_posts()) : $the_query->the_post();
+            $rel_id     = get_the_ID();
+            $title_attr = the_title_attribute('echo=0');
+            if (get_post_format($rel_id) === 'status') : ?>
                 <div class="hRelated--item__status">
-                    <a href="<?php the_permalink(); ?>" aria-label="<?php the_title(); ?>" class="hRelated--snippet">
+                    <a href="<?php the_permalink(); ?>" aria-label="<?php echo esc_attr($title_attr); ?>" class="hRelated--snippet">
                         <?php if (has_excerpt()) : ?>
                             <?php the_excerpt(); ?>
                         <?php else : ?>
-                            <?php $sippnet = get_post_meta(get_the_ID(), '_desription', true) ? get_post_meta(get_the_ID(), '_desription', true) : mb_strimwidth(strip_shortcodes(strip_tags(apply_filters('the_content', $post->post_content))), 0, 240, "...");
-                            echo $sippnet;
-                            ?>
+                            <?php echo esc_html(hera_get_post_snippet($rel_id, 240)); ?>
                         <?php endif; ?>
                     </a>
                     <div class="hRelated--meta">
-                        <time itemprop="datePublished" datetime="<?php echo get_the_date('c'); ?>">
-                            <?php echo human_time_diff(get_the_time('U'), current_time('U')) .  __(' ago', 'Hera'); ?>
+                        <time itemprop="datePublished" datetime="<?php echo esc_attr(get_the_date('c')); ?>">
+                            <?php echo esc_html(human_time_diff(get_the_time('U'), current_time('U')) . __(' ago', 'Hera')); ?>
                         </time>
                         <span class="sep"></span>
                         <?php the_category(' '); ?>
-                        <?php echo hera_get_post_read_time_text(get_the_ID(), '<span class="sep"></span>'); ?>
+                        <?php echo hera_get_post_read_time_text($rel_id, '<span class="sep"></span>'); ?>
                     </div>
                 </div>
             <?php else : ?>
                 <div class="hRelated--item">
-                    <a href="<?php the_permalink(); ?>" aria-label="<?php the_title(); ?>">
-                        <div class="hRelated--image">
-                            <?php if (hera_is_has_image(get_the_ID())) : ?>
-                                <img src="<?php echo hera_get_background_image(get_the_ID(), 400, 200); ?>" class="cover" alt="<?php the_title(); ?>" />
-                            <?php endif; ?>
-                        </div>
-                        <div class="hRelated--title" itemprop="headline">
-                            <?php the_title(); ?>
-                        </div>
-                        <div class="hRelated--meta">
-                            <time datetime="<?php echo get_the_date('c'); ?>" itemprop="datePublished">
-                                <?php echo human_time_diff(get_the_time('U'), current_time('U')) .  __(' ago', 'Hera'); ?>
-                            </time>
-                            <span class="sep"></span>
-                            <?php the_category(' '); ?>
-                            <?php echo hera_get_post_image_count_text(get_the_ID(), '<span class="sep"></span>'); ?>
-                            <?php echo hera_get_post_read_time_text(get_the_ID(), '<span class="sep"></span>'); ?>
-                        </div>
+                    <?php if (hera_is_has_image($rel_id)) : ?>
+                        <a href="<?php the_permalink(); ?>" aria-label="<?php echo esc_attr($title_attr); ?>" class="hRelated--image">
+                            <img src="<?php echo esc_url(hera_get_background_image($rel_id, 400, 200)); ?>" class="cover" alt="<?php echo esc_attr($title_attr); ?>" />
+                        </a>
+                    <?php endif; ?>
+                    <a href="<?php the_permalink(); ?>" class="hRelated--title" itemprop="headline">
+                        <?php the_title(); ?>
                     </a>
+                    <div class="hRelated--meta">
+                        <time datetime="<?php echo esc_attr(get_the_date('c')); ?>" itemprop="datePublished">
+                            <?php echo esc_html(human_time_diff(get_the_time('U'), current_time('U')) . __(' ago', 'Hera')); ?>
+                        </time>
+                        <span class="sep"></span>
+                        <?php the_category(' '); ?>
+                        <?php echo hera_get_post_image_count_text($rel_id, '<span class="sep"></span>'); ?>
+                        <?php echo hera_get_post_read_time_text($rel_id, '<span class="sep"></span>'); ?>
+                    </div>
                 </div>
-            <?php endif; ?>
-        <?php endwhile;
+            <?php endif;
+        endwhile;
         wp_reset_postdata(); ?>
     </div>
 <?php endif; ?>

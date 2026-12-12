@@ -105,7 +105,18 @@
             margin-left: 4px;
         }
 
+        .friend--icon {
+            margin-left: 4px;
+            width: 16px;
+            height: 16px;
+            flex-shrink: 0;
+            vertical-align: middle;
+        }
+
         .comment-reply-link {
+            background: transparent;
+            border: 0;
+            padding: 0;
             display: flex;
             align-items: center;
             cursor: pointer;
@@ -167,6 +178,13 @@
                 color: var(--hera-hover-color);
             }
         }
+    }
+
+    &--awaiting {
+        font-size: 12px;
+        color: var(--hera-warning-color);
+        margin-bottom: 6px;
+        font-style: italic;
     }
 
     &--parent {

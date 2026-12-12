@@ -1,4 +1,11 @@
 .hBackTop {
+    background: transparent;
+    border: 0;
+    padding: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
     .svgIcon {
         width: 17px;
         height: 17px;
@@ -32,7 +39,7 @@
     padding: 20px 0 50px;
 
     a {
-        background-color: #000;
+        background-color: var(--hera-button-bg);
         color: var(--hera-color-white);
         padding: 8px 20px;
         font-size: 14px;
@@ -68,10 +75,14 @@
     width: max-content;
     padding: 3px;
 
+    button,
     span {
         width: 28px;
         height: 28px;
         cursor: pointer;
+        border: 0;
+        padding: 0;
+        background-color: transparent;
         border-radius: 100%;
         display: flex;
         align-items: center;

@@ -30,9 +30,9 @@
 
         &.current,
         &:hover {
-            color: #fff;
-            background-color: #000;
-            border-color: #000;
+            color: var(--hera-color-white);
+            background-color: var(--hera-button-bg);
+            border-color: var(--hera-button-bg);
         }
     }
 
@@ -98,7 +98,7 @@
                 position: absolute;
                 bottom: 5px;
                 right: 5px;
-                background-color: #f8f8f8;
+                background-color: var(--hera-background-gray-lightest);
                 border-radius: 5px;
                 padding: 5px;
                 font-size: 12px;

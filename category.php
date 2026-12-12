@@ -13,8 +13,9 @@ get_header(); ?>
 <?php get_template_part('template-parts/search-bar'); ?>
 <div class="post--list">
     <header class="hTerm--header">
-        <?php if (get_term_meta(get_queried_object_id(), '_thumb', true)) : ?>
-            <img src="<?php echo get_term_meta(get_queried_object_id(), '_thumb', true); ?>" alt="<?php single_term_title('', true); ?>" class="hTerm--image">
+        <?php $thumb = get_term_meta(get_queried_object_id(), '_thumb', true); ?>
+        <?php if ($thumb) : ?>
+            <img src="<?php echo esc_url($thumb); ?>" alt="<?php echo esc_attr(single_term_title('', false)); ?>" class="hTerm--image">
         <?php endif; ?>
         <div class="hTerm--content">
             <h1 class="hTerm--title"><?php single_term_title('', true); ?></h1>

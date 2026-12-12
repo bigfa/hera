@@ -1,7 +1,7 @@
 <?php
 
 /**
- * The template for displaying posts in the Status post format
+ * The template part for displaying the author card
  *
  * @package Bigfa
  * @subpackage Hera
@@ -12,7 +12,7 @@
     <?php echo get_avatar(get_the_author_meta('ID'), 64, '', get_the_author()); ?>
     <div class="hAuthor--content">
         <div class="hAuthor--name">
-            <a href="<?php echo get_author_posts_url(get_the_author_meta('ID')); ?>" class="author">
+            <a href="<?php echo esc_url(get_author_posts_url(get_the_author_meta('ID'))); ?>" class="author">
                 <?php the_author(); ?>
             </a>
         </div>
