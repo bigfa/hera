@@ -4,11 +4,24 @@
 
 Hera is a simple single column wordpress theme with perfect performace and elegance design.
 
-latest version : `0.3.2`
+latest version : `0.4.0`
 
 [中文说明](https://github.com/bigfa/hera/blob/develop/README_CN.md)
 
 ## Changelog
+
+### 0.4.0
+
+- security: add capability & nonce checks and input sanitization for theme settings, category meta, and theme updater
+- security: fix reflected XSS in search results and escape outputs across templates, meta tags, links, and comments
+- security: harden REST API endpoints (POST for post views, validate post/term existence, strict host matching for friend icon)
+- fix: fix fatal error when Aliyun OSS CDN option is enabled
+- fix: fix post views display truncation for >= 1,000 views and add CJK support for post reading time
+- fix: rewrite TOC generator for valid nested HTML and attribute preservation
+- fix: wire up missing settings (`headcode`, `title_sep`, `rss_tag`, `javascript`, `update_time`) and make block editor / admin bar disabling optional
+- fix: fix comment submission error handling, image lightbox interactions, archive view tracking, dark mode styles, and leftover 0.3.0 class names
+- perf: cache post image extraction and avoid running `the_content` filters inside post listing loops and archive page
+- chore: update translations (zh_CN & ja), improve accessibility, minify `misc.js`, and clean up gulp/CI build setup
 
 ### 0.3.2
 

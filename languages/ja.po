@@ -2,9 +2,9 @@
 # This file is distributed under the same license as the Hera theme.
 msgid ""
 msgstr ""
-"Project-Id-Version: Hera 0.3.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/Hera\n"
-"POT-Creation-Date: 2025-08-06T05:26:01+00:00\n"
+"Project-Id-Version: Hera 0.4.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/hera\n"
+"POT-Creation-Date: 2026-12-12T03:29:33+00:00\n"
 "PO-Revision-Date: 2025-08-06 13:31+0800\n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -45,226 +45,312 @@ msgstr ""
 msgid "Sorry, the page you are looking for does not exist."
 msgstr "申し訳ありませんが、お探しのページは存在しません。"
 
-#: comments.php:44
+#: comments.php:38
 msgid "This post has no comment yet"
 msgstr "この投稿にはまだコメントがありません。"
 
-#: modules/article.php:80
+#: footer.php:26 modules/setting.php:164
+msgid "Back to top"
+msgstr "トップに戻る"
+
+#: header.php:45
+msgid "Toggle search"
+msgstr "検索を切り替え"
+
+#: header.php:50
+msgid "Toggle menu"
+msgstr "メニューを切り替え"
+
+#: header.php:85
+msgid "Primary Navigation"
+msgstr "メインナビゲーション"
+
+#: modules/article.php:141
+#, php-format
 msgid "%d pic"
 msgid_plural "%d pics"
 msgstr[0] "%d 枚"
 
-#: modules/base.php:112 modules/setting.php:437
+#: modules/base.php:227 modules/setting.php:271
 msgid "Table of content"
 msgstr "目次"
 
-#: modules/base.php:220 modules/setting.php:46
+#: modules/base.php:278
+#, php-format
+msgid "%1$s, by %2$s, published on %3$s"
+msgstr "%1$s、著者：%2$s、公開日：%3$s"
+
+#: modules/base.php:317
+#, php-format
+msgid "%1$s: Search results for \"%2$s\""
+msgstr "%1$s：「%2$s」の検索結果"
+
+#: modules/base.php:367 modules/setting.php:525
 msgid "Setting saved success!"
 msgstr "設定が保存されました！"
 
-#: modules/base.php:221 modules/setting.php:47
+#: modules/base.php:368 modules/setting.php:526
+msgid "Failed to save settings."
+msgstr "設定の保存に失敗しました。"
+
+#: modules/base.php:369 modules/setting.php:527
 msgid "Upload Image"
 msgstr "画像をアップロード"
 
-#: modules/base.php:222
+#: modules/base.php:370
 msgid "Set Category Image"
 msgstr "カテゴリ画像を設定"
 
-#: modules/base.php:298
+#: modules/base.php:397
+msgid "Comment submitted successfully!"
+msgstr "コメントを送信しました！"
+
+#: modules/base.php:398 modules/comment.php:288
+msgid "Your comment is awaiting moderation."
+msgstr "コメントは承認待ちです。"
+
+#: modules/base.php:399
+msgid "Failed to submit comment. Please try again."
+msgstr "コメントの送信に失敗しました。もう一度お試しください。"
+
+#: modules/base.php:400
+msgid "Just now"
+msgstr "たった今"
+
+#: modules/base.php:401
+msgid "Link copied to clipboard!"
+msgstr "リンクをクリップボードにコピーしました！"
+
+#: modules/base.php:402
+msgid "Failed to copy link."
+msgstr "リンクのコピーに失敗しました。"
+
+#: modules/base.php:403
+msgid "Thanks for your like!"
+msgstr "いいねありがとうございます！"
+
+#: modules/base.php:404
+msgid "Action failed. Please try again."
+msgstr "操作に失敗しました。もう一度お試しください。"
+
+#: modules/base.php:405
+msgid "Dark mode"
+msgstr "ダークモード"
+
+#: modules/base.php:406
+msgid "Light mode"
+msgstr "ライトモード"
+
+#: modules/base.php:407
+msgid "System theme"
+msgstr "システム設定に従う"
+
+#: modules/base.php:472
 msgid "Cover"
 msgstr "カバー"
 
-#: modules/base.php:300
+#: modules/base.php:474
 msgid "Upload"
 msgstr "アップロード"
 
-#: modules/base.php:301
+#: modules/base.php:475
 msgid "Category cover url."
 msgstr "カテゴリカバーのURL"
 
-#: modules/base.php:305 modules/base.php:309
+#: modules/base.php:479 modules/base.php:483
 msgid "Card Template"
 msgstr "カードテンプレート"
 
-#: modules/base.php:311
+#: modules/base.php:485
 msgid "Use Card Template"
 msgstr "カードテンプレートを使用"
 
-#: modules/comment.php:133 modules/comment.php:152 modules/comment.php:182
-#: modules/comment.php:195 modules/comment.php:221 modules/setting.php:27
+#: modules/comment.php:65
+msgid "Friend of author."
+msgstr "著者の友人。"
+
+#: modules/comment.php:121
+msgid "Term not found."
+msgstr "タームが見つかりません。"
+
+#: modules/comment.php:131 modules/comment.php:168 modules/comment.php:191
+#: modules/comment.php:223 modules/setting.php:506
 msgid "Success"
 msgstr "成功"
 
-#: modules/comment.php:269 single.php:32 template-parts/content-archive.php:40
-#: template-parts/content-card.php:33 template-parts/content-status.php:29
-#: template-parts/content.php:40 template-parts/single-related.php:47
-#: template-parts/single-related.php:68
+#: modules/comment.php:158 modules/comment.php:181
+msgid "Post not found."
+msgstr "投稿が見つかりません。"
+
+#: modules/comment.php:275 modules/comment.php:276 modules/setting.php:283
+msgid "Post Author"
+msgstr "投稿者"
+
+#: modules/comment.php:281
+#, php-format
+msgid "Reply to %s"
+msgstr "%s に返信"
+
+#: modules/comment.php:283 single.php:32 template-parts/content-archive.php:37
+#: template-parts/content-card.php:32 template-parts/content-status.php:31
+#: template-parts/content.php:42 template-parts/single-related.php:59
+#: template-parts/single-related.php:78
 msgid " ago"
 msgstr "前"
 
-#: modules/scripts.php:22
+#: modules/scripts.php:33
 msgid "visit"
 msgstr "訪問"
 
-#: modules/scripts.php:26
+#: modules/scripts.php:37
 msgid "No links yet"
 msgstr "リンクはまだありません"
 
-#: modules/scripts.php:83
+#: modules/scripts.php:99
 msgid "No views yet"
 msgstr "まだ閲覧数はありません"
 
-#: modules/scripts.php:85
+#: modules/scripts.php:101
 msgid "1 View"
 msgstr "1 回の閲覧"
 
-#: modules/scripts.php:87
-msgid "%d Views"
-msgstr "%d 回の閲覧"
+#: modules/scripts.php:104
+#, php-format
+msgid "%s Views"
+msgstr "%s 回の閲覧"
 
-#: modules/scripts.php:110
+#: modules/scripts.php:136
 msgid "1 min read"
 msgstr "1 分で読めます"
 
-#: modules/scripts.php:112
+#: modules/scripts.php:138
+#, php-format
 msgid "%d min read"
 msgstr "%d 分で読めます"
 
-#: modules/setting.php:55 modules/setting.php:61
-msgid "Theme Setting"
-msgstr "テーマ設定"
-
-#: modules/setting.php:62 modules/setting.php:85
-msgid "Documentation"
-msgstr "ドキュメンテーション"
-
-#: modules/setting.php:112
-msgid "Save"
-msgstr "保存"
-
-#: modules/setting.php:201
+#: modules/setting.php:25
 msgid "Basic Setting"
 msgstr "基本設定"
 
-#: modules/setting.php:206
+#: modules/setting.php:30
 msgid "Feature Setting"
 msgstr "機能設定"
 
-#: modules/setting.php:212
-msgid "Singluar Setting"
-msgstr "単数設定"
+#: modules/setting.php:35
+msgid "Singular Setting"
+msgstr "投稿ページ設定"
 
-#: modules/setting.php:217
+#: modules/setting.php:40
 msgid "SNS Setting"
 msgstr "SNS設定"
 
-#: modules/setting.php:222
+#: modules/setting.php:45
 msgid "Custom Setting"
 msgstr "カスタム設定"
 
-#: modules/setting.php:233
+#: modules/setting.php:56
 msgid "Description"
 msgstr "説明"
 
-#: modules/setting.php:234
+#: modules/setting.php:57
 msgid "Site description"
 msgstr "サイトの説明"
 
-#: modules/setting.php:239
+#: modules/setting.php:62
 msgid "Headcode"
 msgstr "ヘッドコード"
 
-#: modules/setting.php:240
+#: modules/setting.php:63
 msgid ""
 "You can add content to the head tag, such as site verification tags, and so "
 "on."
 msgstr "ヘッドタグにサイト検証タグなどのコンテンツを追加できます。"
 
-#: modules/setting.php:245
+#: modules/setting.php:68
 msgid "Logo"
 msgstr "ロゴ"
 
-#: modules/setting.php:246
+#: modules/setting.php:69
 msgid "Logo address, preferably in a square shape."
 msgstr "ロゴのアドレス、できれば正方形の形状で。"
 
-#: modules/setting.php:251
+#: modules/setting.php:74
 msgid "Site Name"
 msgstr "サイト名"
 
-#: modules/setting.php:252
+#: modules/setting.php:75
 msgid "sitename, replace default value."
 msgstr "サイト名、デフォルト値を置き換えます。"
 
-#: modules/setting.php:257
+#: modules/setting.php:80
 msgid "Site Description"
 msgstr "サイトの説明"
 
-#: modules/setting.php:258
+#: modules/setting.php:81
 msgid "Description, replace default value."
 msgstr "説明、デフォルト値を置き換えます。"
 
-#: modules/setting.php:263
+#: modules/setting.php:86
 msgid "Og default thumb"
 msgstr "OGデフォルトサムネイル"
 
-#: modules/setting.php:264
+#: modules/setting.php:87
 msgid "Og meta default thumb address."
 msgstr "OGメタデフォルトサムネイルアドレス。"
 
-#: modules/setting.php:269
+#: modules/setting.php:92
 msgid "Favicon"
 msgstr "ファビコン"
 
-#: modules/setting.php:270
+#: modules/setting.php:93
 msgid "Favicon address"
 msgstr "ファビコンのアドレス"
 
-#: modules/setting.php:275
+#: modules/setting.php:98
 msgid "Title sep"
 msgstr "タイトル区切り"
 
-#: modules/setting.php:276
+#: modules/setting.php:99
 msgid "Default is"
 msgstr "デフォルトは"
 
-#: modules/setting.php:281
+#: modules/setting.php:104
 msgid "Disable block css"
 msgstr "ブロックCSSを無効にする"
 
-#: modules/setting.php:282
+#: modules/setting.php:105
 msgid "Do not load block-style files."
 msgstr "ブロックスタイルファイルを読み込まない。"
 
-#: modules/setting.php:287
+#: modules/setting.php:110
 msgid "Gravatar proxy"
 msgstr "Gravatarプロキシ"
 
-#: modules/setting.php:288
+#: modules/setting.php:111
 msgid "Gravatar proxy domain,like <code>cravatar.cn</code>"
 msgstr "Gravatarプロキシドメイン、例えば<code>cravatar.cn</code>"
 
-#: modules/setting.php:293
+#: modules/setting.php:116
 msgid "RSS Tag"
 msgstr "RSSタグ"
 
-#: modules/setting.php:294
+#: modules/setting.php:117
 msgid "You can add tag in rss to verify follow."
 msgstr "フォローを確認するためにRSSにタグを追加できます。"
 
-#: modules/setting.php:305
+#: modules/setting.php:128
 msgid "Update notice"
 msgstr "更新通知"
 
-#: modules/setting.php:306
+#: modules/setting.php:129
 msgid "Get theme update notice."
 msgstr "テーマの更新通知を受け取ります。"
 
-#: modules/setting.php:311
+#: modules/setting.php:134
 msgid "Upyun CDN"
 msgstr "Upyun CDN"
 
-#: modules/setting.php:312
+#: modules/setting.php:135
 msgid ""
 "Make sure all images are uploaded to Upyun, otherwise thumbnails may not "
 "display properly."
@@ -272,11 +358,11 @@ msgstr ""
 "すべての画像がUpyunにアップロードされていることを確認してください。そうしない"
 "と、サムネイルが正しく表示されない場合があります。"
 
-#: modules/setting.php:317
+#: modules/setting.php:140
 msgid "Aliyun OSS CDN"
 msgstr "Aliyun OSS CDN"
 
-#: modules/setting.php:318
+#: modules/setting.php:141
 msgid ""
 "Make sure all images are uploaded to Aliyun OSS, otherwise thumbnails may "
 "not display properly."
@@ -284,11 +370,11 @@ msgstr ""
 "すべての画像がAliyun OSSにアップロードされていることを確認してください。そう"
 "しないと、サムネイルが正しく表示されない場合があります。"
 
-#: modules/setting.php:323
+#: modules/setting.php:146
 msgid "Qiniu OSS CDN"
 msgstr "Qiniu OSS CDN"
 
-#: modules/setting.php:324
+#: modules/setting.php:147
 msgid ""
 "Make sure all images are uploaded to Qiniu OSS, otherwise thumbnails may not "
 "display properly."
@@ -296,299 +382,413 @@ msgstr ""
 "すべての画像がQiniu OSSにアップロードされていることを確認してください。そうし"
 "ないと、サムネイルが正しく表示されない場合があります。"
 
-#: modules/setting.php:329
+#: modules/setting.php:152
 msgid "Dark Mode"
 msgstr "ダークモード"
 
-#: modules/setting.php:330
+#: modules/setting.php:153
 msgid "Enable dark mode"
 msgstr "ダークモードを有効にする"
 
-#: modules/setting.php:335
+#: modules/setting.php:158
 msgid "Default thumbnail"
 msgstr "デフォルトサムネイル"
 
-#: modules/setting.php:336
+#: modules/setting.php:159
 msgid "Default thumbnail address"
 msgstr "デフォルトサムネイルアドレス"
 
-#: modules/setting.php:341
-msgid "Back to top"
-msgstr "トップに戻る"
-
-#: modules/setting.php:342
+#: modules/setting.php:165
 msgid "Enable back to top"
 msgstr "トップに戻るを有効にする"
 
-#: modules/setting.php:371 modules/setting.php:372
+#: modules/setting.php:170
+msgid "Single column"
+msgstr "シングルカラム"
+
+#: modules/setting.php:171
+msgid "Enable single column layout"
+msgstr "シングルカラムレイアウトを有効にする"
+
+#: modules/setting.php:176
+msgid "Image count"
+msgstr "画像数"
+
+#: modules/setting.php:177
+msgid "Enable image count in homepage"
+msgstr "ホームページに画像数を表示する"
+
+#: modules/setting.php:182
+msgid "View info"
+msgstr "閲覧数表示"
+
+#: modules/setting.php:183
+msgid "Enable view info in homepage"
+msgstr "ホームページに閲覧数を表示する"
+
+#: modules/setting.php:188 modules/setting.php:189
 msgid "Hide home cover"
 msgstr "ホームカバーを非表示にする"
 
-#: modules/setting.php:377
+#: modules/setting.php:194
 msgid "Exclude status"
 msgstr "ステータスを除外する"
 
-#: modules/setting.php:378
+#: modules/setting.php:195
 msgid "Exclude post type status in homepage"
 msgstr "ホームページで投稿タイプのステータスを除外する"
 
-#: modules/setting.php:389
+#: modules/setting.php:200
+msgid "Disable block editor"
+msgstr "ブロックエディターを無効化"
+
+#: modules/setting.php:201
+msgid "Use the classic editor instead of the block editor."
+msgstr "ブロックエディターの代わりにクラシックエディターを使用します。"
+
+#: modules/setting.php:206
+msgid "Hide admin bar"
+msgstr "管理バーを非表示"
+
+#: modules/setting.php:207
+msgid "Hide the WordPress admin bar on the frontend."
+msgstr "フロントエンドで WordPress 管理バーを非表示にします。"
+
+#: modules/setting.php:217
 msgid "Author bio"
 msgstr "著者のプロフィール"
 
-#: modules/setting.php:390
+#: modules/setting.php:218
 msgid "Enable author bio"
 msgstr "著者のプロフィールを有効にする"
 
-#: modules/setting.php:401
+#: modules/setting.php:223
+msgid "Reading mode"
+msgstr "リーディングモード"
+
+#: modules/setting.php:224
+msgid "Enable reading mode"
+msgstr "リーディングモードを有効にする"
+
+#: modules/setting.php:229
+msgid "Update time"
+msgstr "更新日時"
+
+#: modules/setting.php:230
+msgid "Show post last updated time."
+msgstr "投稿の最終更新日時を表示する。"
+
+#: modules/setting.php:235
 msgid "Related posts"
 msgstr "関連記事"
 
-#: modules/setting.php:402
+#: modules/setting.php:236
 msgid "Enable related posts"
 msgstr "関連記事を有効にする"
 
-#: modules/setting.php:407
+#: modules/setting.php:241
 msgid "Post like"
 msgstr "投稿にいいね"
 
-#: modules/setting.php:408
+#: modules/setting.php:242
 msgid "Enable post like"
 msgstr "投稿にいいねを有効にする"
 
-#: modules/setting.php:413
+#: modules/setting.php:247
 msgid "Post navigation"
 msgstr "投稿ナビゲーション"
 
-#: modules/setting.php:414
+#: modules/setting.php:248
 msgid "Enable post navigation"
 msgstr "投稿ナビゲーションを有効にする"
 
-#: modules/setting.php:419
+#: modules/setting.php:253
 msgid "Copy link"
 msgstr "リンクをコピー"
 
-#: modules/setting.php:420
+#: modules/setting.php:254
 msgid "Enable copy link"
 msgstr "リンクをコピーを有効にする"
 
-#: modules/setting.php:431
+#: modules/setting.php:259
+msgid "Back to home"
+msgstr "ホームへ戻る"
+
+#: modules/setting.php:260
+msgid "Show back to home link after post."
+msgstr "記事の後にホームへ戻るリンクを表示する。"
+
+#: modules/setting.php:265
 msgid "Show parent comment"
 msgstr "親コメントを表示"
 
-#: modules/setting.php:432
+#: modules/setting.php:266
 msgid "Enable show parent comment"
 msgstr "親コメントを表示を有効にする"
 
-#: modules/setting.php:438
+#: modules/setting.php:272
 msgid "Enable table of content"
 msgstr "目次を有効にする"
 
-#: modules/setting.php:443
+#: modules/setting.php:277
 msgid "Start heading"
 msgstr "開始見出し"
 
-#: modules/setting.php:444
-msgid "Start heading,default h3"
-msgstr "開始見出し、デフォルトはh3"
+#: modules/setting.php:278
+msgid "Start heading level (2-6), default is 3 (h3)."
+msgstr "目次の開始見出しレベル（2〜6）、デフォルトは 3（h3）です。"
 
-#: modules/setting.php:449
-msgid "Post Author"
-msgstr "投稿者"
-
-#: modules/setting.php:450
+#: modules/setting.php:284
 msgid "Show post author tip in comment"
 msgstr "コメントに投稿者のヒントを表示"
 
-#: modules/setting.php:455
+#: modules/setting.php:289
 msgid "Disable comment link"
 msgstr "コメントリンクを無効にする"
 
-#: modules/setting.php:456
+#: modules/setting.php:290
 msgid "Disable comment author url"
 msgstr "コメント投稿者のURLを無効にする"
 
-#: modules/setting.php:461
+#: modules/setting.php:295
 msgid "No reply text"
 msgstr "返信がない場合のテキスト"
 
-#: modules/setting.php:462
+#: modules/setting.php:296
 msgid "Text display when no comment in current post."
 msgstr "現在の投稿にコメントがない場合に表示されるテキスト。"
 
-#: modules/setting.php:467
+#: modules/setting.php:301
 msgid "Friend icon"
 msgstr "友達アイコン"
 
-#: modules/setting.php:468
+#: modules/setting.php:302
 msgid "Show icon when comment author url is in blogroll."
 msgstr "コメント投稿者のURLがブログロールにある場合にアイコンを表示"
 
-#: modules/setting.php:473
+#: modules/setting.php:307
 msgid "Post image zoom"
 msgstr "投稿画像のズーム"
 
-#: modules/setting.php:474
+#: modules/setting.php:308
 msgid "Zoom image when a tag link to image url."
 msgstr "タグが画像URLにリンクされているときに画像をズームします。"
 
-#: modules/setting.php:486
+#: modules/setting.php:319
 msgid "Footer SNS Icons"
 msgstr "フッターSNSアイコン"
 
-#: modules/setting.php:487
+#: modules/setting.php:320
 msgid ""
-"Show sns icons in footer, if this setting is on, the footer menu won',t be "
+"Show sns icons in footer, if this setting is on, the footer menu won't be "
 "displayed."
-msgstr ""
-"フッターにSNSアイコンを表示します。この設定がオンの場合、フッターメニューは表"
-"示されません。"
+msgstr "フッターにSNSアイコンを表示します。この設定がオンの場合、フッターメニューは表示されません。"
 
-#: modules/setting.php:492 template-parts/sns.php:42
+#: modules/setting.php:325 template-parts/sns.php:42
 msgid "Telegram"
 msgstr "テレグラム"
 
-#: modules/setting.php:493
+#: modules/setting.php:326
 msgid "Telegram link"
 msgstr "テレグラムリンク"
 
-#: modules/setting.php:498 template-parts/sns.php:23
+#: modules/setting.php:331 template-parts/sns.php:23
 msgid "Email"
 msgstr "メール"
 
-#: modules/setting.php:499
+#: modules/setting.php:332
 msgid "Your email address"
 msgstr "あなたのメールアドレス"
 
-#: modules/setting.php:504 template-parts/sns.php:58
+#: modules/setting.php:337 template-parts/sns.php:56
 msgid "Instagram"
 msgstr "インスタグラム"
 
-#: modules/setting.php:505
+#: modules/setting.php:338
 msgid "Instagram link"
 msgstr "インスタグラムリンク"
 
-#: modules/setting.php:510 template-parts/sns.php:51
+#: modules/setting.php:343 template-parts/sns.php:49
 msgid "Twitter"
 msgstr "ツイッター"
 
-#: modules/setting.php:511
+#: modules/setting.php:344
 msgid "Twitter link"
 msgstr "ツイッターリンク"
 
-#: modules/setting.php:516
+#: modules/setting.php:349
 msgid "RSS"
 msgstr "RSS"
 
-#: modules/setting.php:517
+#: modules/setting.php:350
 msgid "RSS link"
 msgstr "RSSリンク"
 
-#: modules/setting.php:522 template-parts/sns.php:65
+#: modules/setting.php:355 template-parts/sns.php:63
 msgid "Github"
 msgstr "ギットハブ"
 
-#: modules/setting.php:523
+#: modules/setting.php:356
 msgid "Github link"
 msgstr "ギットハブリンク"
 
-#: modules/setting.php:528 template-parts/sns.php:72
+#: modules/setting.php:361 template-parts/sns.php:70
 msgid "Discord"
 msgstr "ディスコード"
 
-#: modules/setting.php:529
+#: modules/setting.php:362
 msgid "Discord link"
 msgstr "ディスコードリンク"
 
-#: modules/setting.php:534 template-parts/sns.php:79
+#: modules/setting.php:367 template-parts/sns.php:77
 msgid "Mastodon"
 msgstr "マストドン"
 
-#: modules/setting.php:535
+#: modules/setting.php:368
 msgid "Mastodon link"
 msgstr "マストドンリンク"
 
-#: modules/setting.php:540
+#: modules/setting.php:373 template-parts/sns.php:84
 msgid "Threads"
 msgstr "スレッド"
 
-#: modules/setting.php:541
+#: modules/setting.php:374
 msgid "Threads link"
 msgstr "スレッドリンク"
 
-#: modules/setting.php:546
+#: modules/setting.php:379
 msgid "Custom"
 msgstr "カスタム"
 
-#: modules/setting.php:547
+#: modules/setting.php:380
 msgid "Custom sns link,use html."
 msgstr "カスタムSNSリンク、HTMLを使用。"
 
-#: modules/setting.php:557
+#: modules/setting.php:390
 msgid "CSS"
 msgstr "CSS"
 
-#: modules/setting.php:558
+#: modules/setting.php:391
 msgid "Custom CSS"
 msgstr "カスタムCSS"
 
-#: modules/setting.php:563
+#: modules/setting.php:396
 msgid "Javascript"
 msgstr "JavaScript"
 
-#: modules/setting.php:564
+#: modules/setting.php:397
 msgid "Custom Javascript"
 msgstr "カスタムJavaScript"
 
-#: modules/setting.php:569
+#: modules/setting.php:402
 msgid "Copyright"
 msgstr "著作権"
 
-#: modules/setting.php:570
+#: modules/setting.php:403
 msgid "Custom footer content"
 msgstr "カスタムフッターコンテンツ"
+
+#: modules/setting.php:482 modules/update.php:96
+msgid "Permission denied."
+msgstr "権限がありません。"
+
+#: modules/setting.php:489
+msgid "Security check failed."
+msgstr "セキュリティチェックに失敗しました。"
+
+#: modules/setting.php:496
+msgid "Invalid settings data."
+msgstr "設定データが無効です。"
+
+#: modules/setting.php:535 modules/setting.php:543
+msgid "Theme Setting"
+msgstr "テーマ設定"
+
+#: modules/setting.php:544 modules/setting.php:574
+msgid "Documentation"
+msgstr "ドキュメンテーション"
+
+#: modules/setting.php:600
+msgid "Save"
+msgstr "保存"
+
+#: modules/update.php:64
+#, php-format
+msgid ""
+"A new version of Hera (%1$s) is available. Current version: %2$s. Please "
+"back up your files before updating."
+msgstr "Hera の新バージョン（%1$s）が利用可能です。現在のバージョン：%2$s。更新前にファイルをバックアップしてください。"
+
+#: modules/update.php:70
+msgid "Update now"
+msgstr "今すぐ更新"
+
+#: modules/update.php:103
+msgid "Invalid theme version."
+msgstr "無効なテーマバージョンです。"
+
+#: modules/update.php:135
+msgid "Update Theme"
+msgstr "テーマを更新"
+
+#: page.php:38 single.php:104 templates/template-map.php:20
+msgid "Back to homepage"
+msgstr "ホームページに戻る"
 
 #: search.php:16
 msgid "Search results for: "
 msgstr "検索結果: "
 
-#: single.php:41
+#: search.php:25
+msgid "No results found."
+msgstr "結果が見つかりませんでした。"
+
+#: single.php:28
+#, php-format
+msgid "%s's avatar"
+msgstr "%s のアバター"
+
+#: single.php:39
 msgid "Jump to comments"
 msgstr "コメントに移動"
 
-#: single.php:56 single.php:57
+#: single.php:53 single.php:54
 msgid "View all status posts"
 msgstr "すべてのステータスポストを表示"
 
-#: single.php:69
+#: single.php:66
 msgid "Updated on"
 msgstr "更新日"
 
-#: single.php:92
+#: single.php:72
+msgid "Like this post"
+msgstr "この記事にいいねする"
+
+#: single.php:89
 msgid "Copy link."
 msgstr "リンクをコピー"
 
-#: single.php:107
-msgid "Back to homepage"
-msgstr "ホームページに戻る"
-
-#: template-parts/content.php:20
+#: template-parts/content.php:24
 msgid "Sticky"
 msgstr "スティッキー"
 
-#: template-parts/post-navigation.php:14
+#: template-parts/post-navigation.php:18
 msgid "Post"
 msgstr "投稿"
 
-#: template-parts/post-navigation.php:19
+#: template-parts/post-navigation.php:26
 msgid "Previous"
 msgstr "前の投稿"
 
-#: template-parts/post-navigation.php:35
+#: template-parts/post-navigation.php:44
 msgid "Next"
 msgstr "次の投稿"
 
-#: template-parts/single-related.php:30
+#: template-parts/search-bar.php:15
+msgid "Toggle reading mode"
+msgstr "リーディングモードを切り替え"
+
+#: template-parts/single-related.php:42
 msgid "Related Posts"
 msgstr "関連記事"
 

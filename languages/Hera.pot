@@ -1,17 +1,17 @@
-# Copyright (C) 2025 bigfa
+# Copyright (C) 2026 bigfa
 # This file is distributed under the same license as the Hera theme.
 msgid ""
 msgstr ""
-"Project-Id-Version: Hera 0.3.2\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/Hera\n"
+"Project-Id-Version: Hera 0.4.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/hera\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2025-08-07T16:50:12+00:00\n"
+"POT-Creation-Date: 2026-12-12T04:11:11+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.11.0\n"
+"X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: Hera\n"
 
 #. Theme Name of the theme
@@ -43,577 +43,706 @@ msgstr ""
 msgid "Sorry, the page you are looking for does not exist."
 msgstr ""
 
-#: comments.php:44
+#: comments.php:38
 msgid "This post has no comment yet"
 msgstr ""
 
-#: modules/article.php:84
+#: footer.php:26
+#: modules/setting.php:164
+msgid "Back to top"
+msgstr ""
+
+#: header.php:45
+msgid "Toggle search"
+msgstr ""
+
+#: header.php:50
+msgid "Toggle menu"
+msgstr ""
+
+#: header.php:85
+msgid "Primary Navigation"
+msgstr ""
+
+#: modules/article.php:141
+#, php-format
 msgid "%d pic"
 msgid_plural "%d pics"
 msgstr[0] ""
 msgstr[1] ""
 
-#: modules/base.php:123
-#: modules/setting.php:437
+#: modules/base.php:227
+#: modules/setting.php:271
 msgid "Table of content"
 msgstr ""
 
-#: modules/base.php:231
-#: modules/setting.php:46
+#: modules/base.php:278
+#, php-format
+msgid "%1$s, by %2$s, published on %3$s"
+msgstr ""
+
+#: modules/base.php:317
+#, php-format
+msgid "%1$s: Search results for \"%2$s\""
+msgstr ""
+
+#: modules/base.php:367
+#: modules/setting.php:525
 msgid "Setting saved success!"
 msgstr ""
 
-#: modules/base.php:232
-#: modules/setting.php:47
+#: modules/base.php:368
+#: modules/setting.php:526
+msgid "Failed to save settings."
+msgstr ""
+
+#: modules/base.php:369
+#: modules/setting.php:527
 msgid "Upload Image"
 msgstr ""
 
-#: modules/base.php:233
+#: modules/base.php:370
 msgid "Set Category Image"
 msgstr ""
 
-#: modules/base.php:258
+#: modules/base.php:397
 msgid "Comment submitted successfully!"
 msgstr ""
 
-#: modules/base.php:259
+#: modules/base.php:398
+#: modules/comment.php:288
+msgid "Your comment is awaiting moderation."
+msgstr ""
+
+#: modules/base.php:399
+msgid "Failed to submit comment. Please try again."
+msgstr ""
+
+#: modules/base.php:400
 msgid "Just now"
 msgstr ""
 
-#: modules/base.php:260
+#: modules/base.php:401
 msgid "Link copied to clipboard!"
 msgstr ""
 
-#: modules/base.php:261
+#: modules/base.php:402
+msgid "Failed to copy link."
+msgstr ""
+
+#: modules/base.php:403
 msgid "Thanks for your like!"
 msgstr ""
 
-#: modules/base.php:312
+#: modules/base.php:404
+msgid "Action failed. Please try again."
+msgstr ""
+
+#: modules/base.php:405
+msgid "Dark mode"
+msgstr ""
+
+#: modules/base.php:406
+msgid "Light mode"
+msgstr ""
+
+#: modules/base.php:407
+msgid "System theme"
+msgstr ""
+
+#: modules/base.php:472
 msgid "Cover"
 msgstr ""
 
-#: modules/base.php:314
+#: modules/base.php:474
 msgid "Upload"
 msgstr ""
 
-#: modules/base.php:315
+#: modules/base.php:475
 msgid "Category cover url."
 msgstr ""
 
-#: modules/base.php:319
-#: modules/base.php:323
+#: modules/base.php:479
+#: modules/base.php:483
 msgid "Card Template"
 msgstr ""
 
-#: modules/base.php:325
+#: modules/base.php:485
 msgid "Use Card Template"
 msgstr ""
 
-#: modules/comment.php:39
+#: modules/comment.php:65
 msgid "Friend of author."
 msgstr ""
 
-#: modules/comment.php:88
-#: modules/comment.php:116
-#: modules/comment.php:129
-#: modules/comment.php:155
-#: modules/setting.php:27
+#: modules/comment.php:121
+msgid "Term not found."
+msgstr ""
+
+#: modules/comment.php:131
+#: modules/comment.php:168
+#: modules/comment.php:191
+#: modules/comment.php:223
+#: modules/setting.php:506
 msgid "Success"
 msgstr ""
 
-#: modules/comment.php:197
-#: modules/comment.php:198
-#: modules/setting.php:449
+#: modules/comment.php:158
+#: modules/comment.php:181
+msgid "Post not found."
+msgstr ""
+
+#: modules/comment.php:275
+#: modules/comment.php:276
+#: modules/setting.php:283
 msgid "Post Author"
 msgstr ""
 
-#: modules/comment.php:203
+#: modules/comment.php:281
+#, php-format
+msgid "Reply to %s"
+msgstr ""
+
+#: modules/comment.php:283
 #: single.php:32
-#: template-parts/content-archive.php:40
+#: template-parts/content-archive.php:37
 #: template-parts/content-card.php:32
 #: template-parts/content-status.php:31
-#: template-parts/content.php:40
-#: template-parts/single-related.php:47
-#: template-parts/single-related.php:67
+#: template-parts/content.php:42
+#: template-parts/single-related.php:59
+#: template-parts/single-related.php:78
 msgid " ago"
 msgstr ""
 
-#: modules/scripts.php:22
+#: modules/scripts.php:33
 msgid "visit"
 msgstr ""
 
-#: modules/scripts.php:26
+#: modules/scripts.php:37
 msgid "No links yet"
 msgstr ""
 
-#: modules/scripts.php:83
+#: modules/scripts.php:99
 msgid "No views yet"
 msgstr ""
 
-#: modules/scripts.php:85
+#: modules/scripts.php:101
 msgid "1 View"
 msgstr ""
 
-#: modules/scripts.php:88
-msgid "%d Views"
+#: modules/scripts.php:104
+#, php-format
+msgid "%s Views"
 msgstr ""
 
-#: modules/scripts.php:112
+#: modules/scripts.php:136
 msgid "1 min read"
 msgstr ""
 
-#: modules/scripts.php:114
+#: modules/scripts.php:138
+#, php-format
 msgid "%d min read"
 msgstr ""
 
-#: modules/setting.php:55
-#: modules/setting.php:61
-msgid "Theme Setting"
-msgstr ""
-
-#: modules/setting.php:62
-#: modules/setting.php:85
-msgid "Documentation"
-msgstr ""
-
-#: modules/setting.php:112
-msgid "Save"
-msgstr ""
-
-#: modules/setting.php:201
+#: modules/setting.php:25
 msgid "Basic Setting"
 msgstr ""
 
-#: modules/setting.php:206
+#: modules/setting.php:30
 msgid "Feature Setting"
 msgstr ""
 
-#: modules/setting.php:212
-msgid "Singluar Setting"
+#: modules/setting.php:35
+msgid "Singular Setting"
 msgstr ""
 
-#: modules/setting.php:217
+#: modules/setting.php:40
 msgid "SNS Setting"
 msgstr ""
 
-#: modules/setting.php:222
+#: modules/setting.php:45
 msgid "Custom Setting"
 msgstr ""
 
-#: modules/setting.php:233
+#: modules/setting.php:56
 msgid "Description"
 msgstr ""
 
-#: modules/setting.php:234
+#: modules/setting.php:57
 msgid "Site description"
 msgstr ""
 
-#: modules/setting.php:239
+#: modules/setting.php:62
 msgid "Headcode"
 msgstr ""
 
-#: modules/setting.php:240
+#: modules/setting.php:63
 msgid "You can add content to the head tag, such as site verification tags, and so on."
 msgstr ""
 
-#: modules/setting.php:245
+#: modules/setting.php:68
 msgid "Logo"
 msgstr ""
 
-#: modules/setting.php:246
+#: modules/setting.php:69
 msgid "Logo address, preferably in a square shape."
 msgstr ""
 
-#: modules/setting.php:251
+#: modules/setting.php:74
 msgid "Site Name"
 msgstr ""
 
-#: modules/setting.php:252
+#: modules/setting.php:75
 msgid "sitename, replace default value."
 msgstr ""
 
-#: modules/setting.php:257
+#: modules/setting.php:80
 msgid "Site Description"
 msgstr ""
 
-#: modules/setting.php:258
+#: modules/setting.php:81
 msgid "Description, replace default value."
 msgstr ""
 
-#: modules/setting.php:263
+#: modules/setting.php:86
 msgid "Og default thumb"
 msgstr ""
 
-#: modules/setting.php:264
+#: modules/setting.php:87
 msgid "Og meta default thumb address."
 msgstr ""
 
-#: modules/setting.php:269
+#: modules/setting.php:92
 msgid "Favicon"
 msgstr ""
 
-#: modules/setting.php:270
+#: modules/setting.php:93
 msgid "Favicon address"
 msgstr ""
 
-#: modules/setting.php:275
+#: modules/setting.php:98
 msgid "Title sep"
 msgstr ""
 
-#: modules/setting.php:276
+#: modules/setting.php:99
 msgid "Default is"
 msgstr ""
 
-#: modules/setting.php:281
+#: modules/setting.php:104
 msgid "Disable block css"
 msgstr ""
 
-#: modules/setting.php:282
+#: modules/setting.php:105
 msgid "Do not load block-style files."
 msgstr ""
 
-#: modules/setting.php:287
+#: modules/setting.php:110
 msgid "Gravatar proxy"
 msgstr ""
 
-#: modules/setting.php:288
+#: modules/setting.php:111
 msgid "Gravatar proxy domain,like <code>cravatar.cn</code>"
 msgstr ""
 
-#: modules/setting.php:293
+#: modules/setting.php:116
 msgid "RSS Tag"
 msgstr ""
 
-#: modules/setting.php:294
+#: modules/setting.php:117
 msgid "You can add tag in rss to verify follow."
 msgstr ""
 
-#: modules/setting.php:305
+#: modules/setting.php:128
 msgid "Update notice"
 msgstr ""
 
-#: modules/setting.php:306
+#: modules/setting.php:129
 msgid "Get theme update notice."
 msgstr ""
 
-#: modules/setting.php:311
+#: modules/setting.php:134
 msgid "Upyun CDN"
 msgstr ""
 
-#: modules/setting.php:312
+#: modules/setting.php:135
 msgid "Make sure all images are uploaded to Upyun, otherwise thumbnails may not display properly."
 msgstr ""
 
-#: modules/setting.php:317
+#: modules/setting.php:140
 msgid "Aliyun OSS CDN"
 msgstr ""
 
-#: modules/setting.php:318
+#: modules/setting.php:141
 msgid "Make sure all images are uploaded to Aliyun OSS, otherwise thumbnails may not display properly."
 msgstr ""
 
-#: modules/setting.php:323
+#: modules/setting.php:146
 msgid "Qiniu OSS CDN"
 msgstr ""
 
-#: modules/setting.php:324
+#: modules/setting.php:147
 msgid "Make sure all images are uploaded to Qiniu OSS, otherwise thumbnails may not display properly."
 msgstr ""
 
-#: modules/setting.php:329
+#: modules/setting.php:152
 msgid "Dark Mode"
 msgstr ""
 
-#: modules/setting.php:330
+#: modules/setting.php:153
 msgid "Enable dark mode"
 msgstr ""
 
-#: modules/setting.php:335
+#: modules/setting.php:158
 msgid "Default thumbnail"
 msgstr ""
 
-#: modules/setting.php:336
+#: modules/setting.php:159
 msgid "Default thumbnail address"
 msgstr ""
 
-#: modules/setting.php:341
-msgid "Back to top"
-msgstr ""
-
-#: modules/setting.php:342
+#: modules/setting.php:165
 msgid "Enable back to top"
 msgstr ""
 
-#: modules/setting.php:347
+#: modules/setting.php:170
 msgid "Single column"
 msgstr ""
 
-#: modules/setting.php:348
+#: modules/setting.php:171
 msgid "Enable single column layout"
 msgstr ""
 
-#: modules/setting.php:353
+#: modules/setting.php:176
 msgid "Image count"
 msgstr ""
 
-#: modules/setting.php:354
+#: modules/setting.php:177
 msgid "Enable image count in homepage"
 msgstr ""
 
-#: modules/setting.php:365
+#: modules/setting.php:182
 msgid "View info"
 msgstr ""
 
-#: modules/setting.php:366
+#: modules/setting.php:183
 msgid "Enable view info in homepage"
 msgstr ""
 
-#: modules/setting.php:371
-#: modules/setting.php:372
+#: modules/setting.php:188
+#: modules/setting.php:189
 msgid "Hide home cover"
 msgstr ""
 
-#: modules/setting.php:377
+#: modules/setting.php:194
 msgid "Exclude status"
 msgstr ""
 
-#: modules/setting.php:378
+#: modules/setting.php:195
 msgid "Exclude post type status in homepage"
 msgstr ""
 
-#: modules/setting.php:389
+#: modules/setting.php:200
+msgid "Disable block editor"
+msgstr ""
+
+#: modules/setting.php:201
+msgid "Use the classic editor instead of the block editor."
+msgstr ""
+
+#: modules/setting.php:206
+msgid "Hide admin bar"
+msgstr ""
+
+#: modules/setting.php:207
+msgid "Hide the WordPress admin bar on the frontend."
+msgstr ""
+
+#: modules/setting.php:217
 msgid "Author bio"
 msgstr ""
 
-#: modules/setting.php:390
+#: modules/setting.php:218
 msgid "Enable author bio"
 msgstr ""
 
-#: modules/setting.php:395
+#: modules/setting.php:223
 msgid "Reading mode"
 msgstr ""
 
-#: modules/setting.php:396
+#: modules/setting.php:224
 msgid "Enable reading mode"
 msgstr ""
 
-#: modules/setting.php:401
+#: modules/setting.php:229
+msgid "Update time"
+msgstr ""
+
+#: modules/setting.php:230
+msgid "Show post last updated time."
+msgstr ""
+
+#: modules/setting.php:235
 msgid "Related posts"
 msgstr ""
 
-#: modules/setting.php:402
+#: modules/setting.php:236
 msgid "Enable related posts"
 msgstr ""
 
-#: modules/setting.php:407
+#: modules/setting.php:241
 msgid "Post like"
 msgstr ""
 
-#: modules/setting.php:408
+#: modules/setting.php:242
 msgid "Enable post like"
 msgstr ""
 
-#: modules/setting.php:413
+#: modules/setting.php:247
 msgid "Post navigation"
 msgstr ""
 
-#: modules/setting.php:414
+#: modules/setting.php:248
 msgid "Enable post navigation"
 msgstr ""
 
-#: modules/setting.php:419
+#: modules/setting.php:253
 msgid "Copy link"
 msgstr ""
 
-#: modules/setting.php:420
+#: modules/setting.php:254
 msgid "Enable copy link"
 msgstr ""
 
-#: modules/setting.php:425
+#: modules/setting.php:259
 msgid "Back to home"
 msgstr ""
 
-#: modules/setting.php:426
+#: modules/setting.php:260
 msgid "Show back to home link after post."
 msgstr ""
 
-#: modules/setting.php:431
+#: modules/setting.php:265
 msgid "Show parent comment"
 msgstr ""
 
-#: modules/setting.php:432
+#: modules/setting.php:266
 msgid "Enable show parent comment"
 msgstr ""
 
-#: modules/setting.php:438
+#: modules/setting.php:272
 msgid "Enable table of content"
 msgstr ""
 
-#: modules/setting.php:443
+#: modules/setting.php:277
 msgid "Start heading"
 msgstr ""
 
-#: modules/setting.php:444
-msgid "Start heading,default h3"
+#: modules/setting.php:278
+msgid "Start heading level (2-6), default is 3 (h3)."
 msgstr ""
 
-#: modules/setting.php:450
+#: modules/setting.php:284
 msgid "Show post author tip in comment"
 msgstr ""
 
-#: modules/setting.php:455
+#: modules/setting.php:289
 msgid "Disable comment link"
 msgstr ""
 
-#: modules/setting.php:456
+#: modules/setting.php:290
 msgid "Disable comment author url"
 msgstr ""
 
-#: modules/setting.php:461
+#: modules/setting.php:295
 msgid "No reply text"
 msgstr ""
 
-#: modules/setting.php:462
+#: modules/setting.php:296
 msgid "Text display when no comment in current post."
 msgstr ""
 
-#: modules/setting.php:467
+#: modules/setting.php:301
 msgid "Friend icon"
 msgstr ""
 
-#: modules/setting.php:468
+#: modules/setting.php:302
 msgid "Show icon when comment author url is in blogroll."
 msgstr ""
 
-#: modules/setting.php:473
+#: modules/setting.php:307
 msgid "Post image zoom"
 msgstr ""
 
-#: modules/setting.php:474
+#: modules/setting.php:308
 msgid "Zoom image when a tag link to image url."
 msgstr ""
 
-#: modules/setting.php:486
+#: modules/setting.php:319
 msgid "Footer SNS Icons"
 msgstr ""
 
-#: modules/setting.php:487
-msgid "Show sns icons in footer, if this setting is on, the footer menu won',t be displayed."
+#: modules/setting.php:320
+msgid "Show sns icons in footer, if this setting is on, the footer menu won't be displayed."
 msgstr ""
 
-#: modules/setting.php:492
+#: modules/setting.php:325
 #: template-parts/sns.php:42
 msgid "Telegram"
 msgstr ""
 
-#: modules/setting.php:493
+#: modules/setting.php:326
 msgid "Telegram link"
 msgstr ""
 
-#: modules/setting.php:498
+#: modules/setting.php:331
 #: template-parts/sns.php:23
 msgid "Email"
 msgstr ""
 
-#: modules/setting.php:499
+#: modules/setting.php:332
 msgid "Your email address"
 msgstr ""
 
-#: modules/setting.php:504
-#: template-parts/sns.php:58
+#: modules/setting.php:337
+#: template-parts/sns.php:56
 msgid "Instagram"
 msgstr ""
 
-#: modules/setting.php:505
+#: modules/setting.php:338
 msgid "Instagram link"
 msgstr ""
 
-#: modules/setting.php:510
-#: template-parts/sns.php:51
+#: modules/setting.php:343
+#: template-parts/sns.php:49
 msgid "Twitter"
 msgstr ""
 
-#: modules/setting.php:511
+#: modules/setting.php:344
 msgid "Twitter link"
 msgstr ""
 
-#: modules/setting.php:516
+#: modules/setting.php:349
 msgid "RSS"
 msgstr ""
 
-#: modules/setting.php:517
+#: modules/setting.php:350
 msgid "RSS link"
 msgstr ""
 
-#: modules/setting.php:522
-#: template-parts/sns.php:65
+#: modules/setting.php:355
+#: template-parts/sns.php:63
 msgid "Github"
 msgstr ""
 
-#: modules/setting.php:523
+#: modules/setting.php:356
 msgid "Github link"
 msgstr ""
 
-#: modules/setting.php:528
-#: template-parts/sns.php:72
+#: modules/setting.php:361
+#: template-parts/sns.php:70
 msgid "Discord"
 msgstr ""
 
-#: modules/setting.php:529
+#: modules/setting.php:362
 msgid "Discord link"
 msgstr ""
 
-#: modules/setting.php:534
-#: template-parts/sns.php:79
+#: modules/setting.php:367
+#: template-parts/sns.php:77
 msgid "Mastodon"
 msgstr ""
 
-#: modules/setting.php:535
+#: modules/setting.php:368
 msgid "Mastodon link"
 msgstr ""
 
-#: modules/setting.php:540
+#: modules/setting.php:373
+#: template-parts/sns.php:84
 msgid "Threads"
 msgstr ""
 
-#: modules/setting.php:541
+#: modules/setting.php:374
 msgid "Threads link"
 msgstr ""
 
-#: modules/setting.php:546
+#: modules/setting.php:379
 msgid "Custom"
 msgstr ""
 
-#: modules/setting.php:547
+#: modules/setting.php:380
 msgid "Custom sns link,use html."
 msgstr ""
 
-#: modules/setting.php:557
+#: modules/setting.php:390
 msgid "CSS"
 msgstr ""
 
-#: modules/setting.php:558
+#: modules/setting.php:391
 msgid "Custom CSS"
 msgstr ""
 
-#: modules/setting.php:563
+#: modules/setting.php:396
 msgid "Javascript"
 msgstr ""
 
-#: modules/setting.php:564
+#: modules/setting.php:397
 msgid "Custom Javascript"
 msgstr ""
 
-#: modules/setting.php:569
+#: modules/setting.php:402
 msgid "Copyright"
 msgstr ""
 
-#: modules/setting.php:570
+#: modules/setting.php:403
 msgid "Custom footer content"
 msgstr ""
 
-#: page.php:37
-#: single.php:105
+#: modules/setting.php:482
+#: modules/update.php:96
+msgid "Permission denied."
+msgstr ""
+
+#: modules/setting.php:489
+msgid "Security check failed."
+msgstr ""
+
+#: modules/setting.php:496
+msgid "Invalid settings data."
+msgstr ""
+
+#: modules/setting.php:535
+#: modules/setting.php:543
+msgid "Theme Setting"
+msgstr ""
+
+#: modules/setting.php:544
+#: modules/setting.php:574
+msgid "Documentation"
+msgstr ""
+
+#: modules/setting.php:600
+msgid "Save"
+msgstr ""
+
+#: modules/update.php:64
+#, php-format
+msgid "A new version of Hera (%1$s) is available. Current version: %2$s. Please back up your files before updating."
+msgstr ""
+
+#: modules/update.php:70
+msgid "Update now"
+msgstr ""
+
+#: modules/update.php:103
+msgid "Invalid theme version."
+msgstr ""
+
+#: modules/update.php:135
+msgid "Update Theme"
+msgstr ""
+
+#: page.php:38
+#: single.php:104
 #: templates/template-map.php:20
 msgid "Back to homepage"
 msgstr ""
@@ -622,40 +751,57 @@ msgstr ""
 msgid "Search results for: "
 msgstr ""
 
+#: search.php:25
+msgid "No results found."
+msgstr ""
+
+#: single.php:28
+#, php-format
+msgid "%s's avatar"
+msgstr ""
+
 #: single.php:39
 msgid "Jump to comments"
 msgstr ""
 
+#: single.php:53
 #: single.php:54
-#: single.php:55
 msgid "View all status posts"
 msgstr ""
 
-#: single.php:67
+#: single.php:66
 msgid "Updated on"
 msgstr ""
 
-#: single.php:90
+#: single.php:72
+msgid "Like this post"
+msgstr ""
+
+#: single.php:89
 msgid "Copy link."
 msgstr ""
 
-#: template-parts/content.php:20
+#: template-parts/content.php:24
 msgid "Sticky"
 msgstr ""
 
-#: template-parts/post-navigation.php:14
+#: template-parts/post-navigation.php:18
 msgid "Post"
 msgstr ""
 
-#: template-parts/post-navigation.php:19
+#: template-parts/post-navigation.php:26
 msgid "Previous"
 msgstr ""
 
-#: template-parts/post-navigation.php:35
+#: template-parts/post-navigation.php:44
 msgid "Next"
 msgstr ""
 
-#: template-parts/single-related.php:30
+#: template-parts/search-bar.php:15
+msgid "Toggle reading mode"
+msgstr ""
+
+#: template-parts/single-related.php:42
 msgid "Related Posts"
 msgstr ""
 
